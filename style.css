@@ -1,0 +1,13 @@
+body { font: 16px/1.5 system-ui, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; color: #1d1d1f; }
+h1 { margin: 0; font-size: 2rem; }
+.sub { color: #555; margin-top: .25rem; }
+.headline { font-size: 1.35rem; font-weight: 600; margin: 1.5rem 0 .5rem; }
+.stale { background: #fff4d6; border: 1px solid #e8c25a; padding: .5rem .75rem; border-radius: 6px; }
+.open { color: #555; }
+table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+th, td { text-align: left; padding: .4rem .5rem; border-bottom: 1px solid #e5e5e5; }
+td:first-child { white-space: nowrap; }
+footer { margin-top: 2rem; color: #777; font-size: .85rem; }
+.crowd { font-size: 1.1rem; margin-top: .25rem; }
+@media (max-width: 520px) { th, td { padding: .35rem .3rem; font-size: .9rem; } }
+.versions { color: #444; margin-top: .25rem; }

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hindcast: a forecaster's public record</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Hindcast</h1>
+  <p class="sub">Forecasts of ForecastBench questions, scored by reality. Lower is better; always 0.5 scores 0.250. A lead over a few rounds can still be luck.</p>
+</header>
+<main>
+  <p id="headline" class="headline">Loading the record...</p>
+  <p id="versions" class="versions" hidden></p>
+  <p id="crowd" class="headline crowd" hidden></p>
+  <p id="agent" class="stale" hidden></p>
+  <p id="stale" class="stale" hidden></p>
+  <p id="open" class="open"></p>
+  <table id="rounds"><thead><tr><th>Round due</th><th>What</th><th>Settled</th><th>Brier</th><th>Marked</th></tr></thead><tbody></tbody></table>
+</main>
+<footer>Questions and outcomes: ForecastBench, Forecasting Research Institute, CC BY-SA 4.0.</footer>
+<script src="record.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
