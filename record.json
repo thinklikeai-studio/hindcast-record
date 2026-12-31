@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-30T23:44:06.533974+00:00",
+ "last_run": "2026-12-31T14:42:37.283931+00:00",
  "open": 1303,
  "rows": [
   {
@@ -99,10 +99,10 @@
    "due_date": "2026-12-20",
    "resolution_date": "2026-12-27",
    "p": 0.4874,
-   "outcome": 1,
-   "brier": 0.2628,
-   "kind": "first",
-   "settled_on": "2026-12-30",
+   "outcome": 0,
+   "brier": 0.2376,
+   "kind": "correction",
+   "settled_on": "2026-12-31",
    "model_version": "kinds-k10-v1",
    "replayed": false
   },
